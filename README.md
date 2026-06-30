@@ -110,14 +110,3 @@ Each notebook is self-contained — open it under its corresponding question fol
 
 ---
 
-## ⚠️ Academic Integrity Notice
-
-This repository documents original coursework submitted for **EE200: Signals, Systems and Networks**, IIT Kanpur. It is shared for portfolio and reference purposes. If you are currently enrolled in this or an equivalent course, please consult your institution's academic integrity policy before reusing any part of this work.
-
----
-
-<div align="center">
-
-**Made with 🌊 Fourier Transforms, ☕ caffeine, and a healthy respect for the Nyquist limit.**
-
-</div>
