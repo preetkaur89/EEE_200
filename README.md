@@ -47,6 +47,8 @@ This repository walks through the complete solution to my EE200 (*Signals, Syste
 <br>
 
 ## 🗂️ Repository Structure
+
+```
 .
 ├── Q1-Frequency-Forensics-and-Digital-Detective/
 │   ├── Q1A_Frequency_Forensics.ipynb       2D-DFT periodic noise removal
@@ -65,6 +67,7 @@ This repository walks through the complete solution to my EE200 (*Signals, Syste
 │
 ├── LICENSE
 └── README.md
+```
 
 > 🎬 The full walkthrough video and live deployment link for the audio-fingerprinting app are linked inside `Q3_Report_with_live_links.pdf` — the raw video was too large to host directly in this repo.
 
@@ -136,6 +139,12 @@ Each notebook is self-contained — open the one you want under its question fol
 
 <br>
 
+## ⚠️ Academic Integrity
+
+This repository documents original coursework submitted for *Signals, Systems & Networks* at IIT Kanpur. It's shared here for portfolio purposes. If you're currently taking this or a similar course, please check your institution's academic integrity policy before reusing any part of it.
+
+<br>
+
 ---
 
 <div align="center">
@@ -147,4 +156,3 @@ Department of Electrical Engineering, IIT Kanpur
 *Made with 🌊 Fourier Transforms, ☕ caffeine, and a healthy respect for the Nyquist limit.*
 
 </div>
-
